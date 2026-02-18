@@ -1,0 +1,70 @@
+body.bg {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+}
+
+.login-container, .form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card, .form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 400px;
+    text-align: center;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.btn {
+    background: #0d47a1;
+    color: white;
+    padding: 12px;
+    border: none;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: #1565c0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.module {
+    padding: 20px;
+    background: #e3f2fd;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+a {
+    color: #0d47a1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.subtitle {
+    color: #555;
+    margin-bottom: 15px;
+}

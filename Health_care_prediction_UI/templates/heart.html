@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Heart Disease Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="bg">
+
+<div class="form-container">
+    <div class="form-card">
+        <h1>❤️ Heart Disease Prediction</h1>
+
+        <form action="/predict_heart" method="POST">
+            <input type="number" name="age" placeholder="Age" required>
+
+            <label>Sex</label>
+            <select name="sex">
+                <option value="1">Male</option>
+                <option value="0">Female</option>
+            </select>
+
+            <input type="number" name="cp" placeholder="Chest Pain Type (0-3)" required>
+            <input type="number" name="trestbps" placeholder="Resting Blood Pressure" required>
+            <input type="number" name="chol" placeholder="Cholesterol" required>
+            <input type="number" name="thalach" placeholder="Max Heart Rate Achieved" required>
+
+            <label>Exercise Induced Angina</label>
+            <select name="exang">
+                <option value="1">Yes</option>
+                <option value="0">No</option>
+            </select>
+
+            <input type="number" step="0.1" name="oldpeak" placeholder="Oldpeak" required>
+            <input type="number" name="slope" placeholder="Slope (0-2)" required>
+            <input type="number" name="ca" placeholder="Number of Major Vessels (0-4)" required>
+            <input type="number" name="thal" placeholder="Thal (1-3)" required>
+
+            <button type="submit" class="btn">Predict Heart Disease</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>

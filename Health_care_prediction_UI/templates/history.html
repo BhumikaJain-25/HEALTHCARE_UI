@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="bg">
+<div class="card">
+    <h1>📊 Your Prediction History</h1>
+
+    <h2>❤️ Heart Predictions</h2>
+    {% for row in heart %}
+        <p>Chol: {{ row.chol }} | Result: {{ row.result }} | Date: {{ row.date }}</p>
+    {% endfor %}
+
+    <h2>🩸 Diabetes Predictions</h2>
+    {% for row in diabetes %}
+        <p>Glucose: {{ row.glucose }} | Result: {{ row.result }} | Date: {{ row.date }}</p>
+    {% endfor %}
+
+    <h2>🧠 Parkinson Predictions</h2>
+    {% for row in parkinson %}
+        <p>Fo: {{ row.fo }} | Result: {{ row.result }} | Date: {{ row.date }}</p>
+    {% endfor %}
+
+    <a href="/dashboard" class="btn">Back</a>
+</div>
+</body>
+</html>

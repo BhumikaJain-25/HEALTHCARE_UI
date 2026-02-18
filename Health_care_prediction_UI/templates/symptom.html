@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Symptom Based Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="bg">
+
+<div class="form-container">
+    <h1>💊 Symptom Based Disease Prediction</h1>
+
+    <form action="/predict_symptom" method="POST" class="form-card">
+        <label>Fever</label>
+        <select name="fever">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>Cough</label>
+        <select name="cough">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>Fatigue</label>
+        <select name="fatigue">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <button type="submit" class="btn">Predict Disease</button>
+    </form>
+</div>
+
+</body>
+</html>

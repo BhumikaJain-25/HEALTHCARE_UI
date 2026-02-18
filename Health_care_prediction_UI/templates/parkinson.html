@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parkinson Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="bg">
+
+<div class="form-container">
+    <div class="form-card">
+        <h1>🧠 Parkinson Disease Prediction</h1>
+
+        <form action="/predict_parkinson" method="POST">
+            <input type="number" step="0.001" name="fo" placeholder="MDVP:Fo(Hz)" required>
+            <input type="number" step="0.001" name="fhi" placeholder="MDVP:Fhi(Hz)" required>
+            <input type="number" step="0.001" name="flo" placeholder="MDVP:Flo(Hz)" required>
+
+            <input type="number" step="0.0001" name="jitter_percent" placeholder="MDVP:Jitter(%)" required>
+            <input type="number" step="0.00001" name="jitter_abs" placeholder="MDVP:Jitter(Abs)" required>
+            <input type="number" step="0.0001" name="rap" placeholder="MDVP:RAP" required>
+            <input type="number" step="0.0001" name="ppq" placeholder="MDVP:PPQ" required>
+            <input type="number" step="0.0001" name="ddp" placeholder="Jitter:DDP" required>
+
+            <input type="number" step="0.0001" name="shimmer" placeholder="MDVP:Shimmer" required>
+            <input type="number" step="0.0001" name="shimmer_db" placeholder="MDVP:Shimmer(dB)" required>
+            <input type="number" step="0.0001" name="apq3" placeholder="Shimmer:APQ3" required>
+            <input type="number" step="0.0001" name="apq5" placeholder="Shimmer:APQ5" required>
+            <input type="number" step="0.0001" name="apq" placeholder="MDVP:APQ" required>
+            <input type="number" step="0.0001" name="dda" placeholder="Shimmer:DDA" required>
+
+            <input type="number" step="0.0001" name="nhr" placeholder="NHR" required>
+            <input type="number" step="0.0001" name="hnr" placeholder="HNR" required>
+            <input type="number" step="0.0001" name="rpde" placeholder="RPDE" required>
+            <input type="number" step="0.0001" name="dfa" placeholder="DFA" required>
+            <input type="number" step="0.0001" name="spread1" placeholder="Spread1" required>
+            <input type="number" step="0.0001" name="spread2" placeholder="Spread2" required>
+            <input type="number" step="0.0001" name="d2" placeholder="D2" required>
+            <input type="number" step="0.0001" name="ppe" placeholder="PPE" required>
+
+            <button type="submit" class="btn">Predict Parkinson</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
